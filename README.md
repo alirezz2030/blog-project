@@ -22,7 +22,7 @@ This is a simple blog project built using Django. It allows users to create, vie
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/Alirezz2020/blog-project.git
+   git clone https://github.com/Alirezz2030/blog-project.git
    cd blog-project
 2. Activate the virtual environment: python -m venv .venv
 3. Activate the virtual environment: .venv\Scripts\activate
