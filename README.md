@@ -86,9 +86,10 @@ git push origin feature/your-feature
 **Alireza (alirezz2030)**  
 Python & Django Developer | Data Analysis  
 GitHub: [github.com/alirezz2030](https://github.com/alirezz2030)  
-LinkedIn: [www.linkedin.com/in/narimannamjo](https://www.www.linkedin.com/in/narimannamjo)
+LinkedIn: [www.linkedin.com/in/narimannamjo](https://www.linkedin.com/in/narimannamjo)
 
 ## 🔗 Share
 
 [![Share on LinkedIn](https://img.shields.io/badge/Share%20on-LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/shareArticle?mini=true&url=https://github.com/alirezz2030/blog-project&title=Blog%20Project&summary=A%20Django-based%20blogging%20platform%20with%20posts%2C%20comments%2C%20likes%2C%20and%20tags.&source=https://github.com/alirezz2030)
+
 
